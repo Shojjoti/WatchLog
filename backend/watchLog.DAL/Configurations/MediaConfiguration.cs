@@ -1,4 +1,4 @@
-﻿namespace WatchLog.backend.watchLog.DAL.Configurations
+﻿namespace WatchLog.WatchLog.DAL.Configurations
 {
     public class MediaConfiguration
     {

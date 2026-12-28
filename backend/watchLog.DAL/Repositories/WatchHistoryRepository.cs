@@ -1,4 +1,4 @@
-﻿namespace WatchLog.backend.watchLog.DAL.Repositories
+﻿namespace WatchLog.WatchLog.DAL.Repositories
 {
     public class WatchHistoryRepository
     {

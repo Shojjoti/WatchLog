@@ -1,4 +1,4 @@
-﻿namespace WatchLog.backend.watchLog.DAL.Data
+﻿namespace WatchLog.WatchLog.DAL.EF
 {
     public class WatchlogDbContext
     {

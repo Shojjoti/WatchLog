@@ -1,0 +1,6 @@
+
+<Solution>
+  <Project Path="Watchlog.API/Watchlog.API.csproj" />
+  <Project Path="WatchLog.BLL/WatchLog.BLL.csproj" />
+  <Project Path="WatchLog.DAL/WatchLog.DAL.csproj" />
+</Solution>
