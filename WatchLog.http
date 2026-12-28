@@ -1,0 +1,6 @@
+@WatchLog_HostAddress = http://localhost:5235
+
+GET {{WatchLog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
