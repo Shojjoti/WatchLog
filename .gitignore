@@ -16,3 +16,16 @@ obj/
 
 # IDE
 .idea/
+
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# .NET generated files
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
