@@ -1,4 +1,4 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.BLL.Interfaces
+﻿namespace WatchLog.BLL.Interfaces
 {
     public interface IAuthService
     {

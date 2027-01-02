@@ -1,4 +1,4 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.DAL
+﻿namespace WatchLog.DAL
 {
     public class ReviewRepository
     {

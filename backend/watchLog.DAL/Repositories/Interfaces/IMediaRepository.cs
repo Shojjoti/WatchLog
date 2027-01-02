@@ -1,6 +1,13 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.DAL.Repositories.Interfaces
+﻿
+using WatchLog.DAL.Model;
+
+namespace WatchLog.DAL.Repositories.Interfaces;
+
+public interface IMediaRepository
 {
-    public interface IMediaRepository
-    {
-    }
+    Task<Media?> GetByIdAsync(Guid id);
+    Task<List<Media>> GetAllAsync();
+    Task<Media> AddAsync(Media media);
+    Task UpdateAsync(Media media);
+    Task DeleteAsync(Media media);
 }

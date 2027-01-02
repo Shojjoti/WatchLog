@@ -1,4 +1,4 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.BLL.Media
+﻿namespace WatchLog.BLL.Media
 {
     public class MediaUpdateDto
     {

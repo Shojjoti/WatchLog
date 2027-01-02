@@ -1,4 +1,4 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.BLL.Reviews
+﻿namespace WatchLog.BLL.Reviews
 {
     public class ReviewUpdateDto
     {

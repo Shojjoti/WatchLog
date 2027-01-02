@@ -1,4 +1,4 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.BLL.Services
+﻿namespace WatchLog.BLL.Services
 {
     public class AuthService
     {

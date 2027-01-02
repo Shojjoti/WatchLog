@@ -1,4 +1,4 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.BLL.WatchHistory
+﻿namespace WatchLog.BLL.WatchHistory
 {
     public class WatchHistoryCreateDto
     {

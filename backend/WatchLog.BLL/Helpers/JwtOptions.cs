@@ -1,4 +1,4 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.BLL.Helpers
+﻿namespace WatchLog.BLL.Helpers
 {
     public class JwtOptions
     {

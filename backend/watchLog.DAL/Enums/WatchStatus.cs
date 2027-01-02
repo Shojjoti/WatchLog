@@ -1,6 +1,10 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.DAL.Enums
+﻿namespace WatchLog.DAL.Enums;
+
+public enum WatchStatus
 {
-    public class WatchStatus
-    {
-    }
+    PlanToWatch = 1,
+    Watching = 2,
+    Completed = 3,
+    OnHold = 4,
+    Dropped = 5
 }

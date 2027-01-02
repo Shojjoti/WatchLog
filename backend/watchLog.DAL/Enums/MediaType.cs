@@ -1,6 +1,7 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.DAL.Enums
+﻿namespace WatchLog.DAL.Enums;
+
+public enum MediaType
 {
-    public class MediaType
-    {
-    }
+    Movie = 1,
+    Series = 2
 }

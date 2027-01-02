@@ -1,4 +1,4 @@
-﻿namespace WatchLog.WatchLog_Git.backend.WatchLog.BLL
+﻿namespace WatchLog.BLL
 {
     public class DependencyInjection
     {
